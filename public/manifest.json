@@ -1,0 +1,21 @@
+{
+  "name": "VotaSegura",
+  "short_name": "VotaSegura",
+  "description": "Plataforma de votaciones internas seguras, anónimas e incorruptibles.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F8FA",
+  "theme_color": "#6C5CE7",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --primary: #6C5CE7;
+    --primary-hover: #5A4AD1;
+    --primary-light: #F0EBFF;
+    --background: #FFFFFF;
+    --app-bg: #F8F8FA;
+    --card: #FFFFFF;
+    --border: #F0F0F4;
+    --border-hover: #E2E2EA;
+    --text-primary: #1E1B2E;
+    --text-secondary: #747185;
+    --text-muted: #A3A0B3;
+  }
+}
+
+body {
+  background-color: var(--app-bg);
+  color: var(--text-primary);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overflow: hidden;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E2E2EA;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C8C7D5;
+}
+
+/* Subtle animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* OTP focus effect */
+.otp-input:focus {
+  border-color: #6C5CE7;
+  box-shadow: 0 0 0 4px rgba(108, 92, 231, 0.12);
+}
+
+/* Hide Next.js Dev Badge Overlay ("N") */
+nextjs-portal,
+[data-nextjs-toast],
+[data-nextjs-dev-overlay],
+#nextjs-dev-overlay {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
